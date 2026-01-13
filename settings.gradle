@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven {
+            url = "https://maven.firstdark.dev/releases"
+        }
+
+        // For snapshot builds. Not needed if you don't use them
+        maven {
+            url = "https://maven.firstdark.dev/releases"
+        }
+    }
+}
