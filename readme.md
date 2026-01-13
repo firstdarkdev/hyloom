@@ -58,6 +58,9 @@ pluginManagement {
 
 ### Step 2
 
+
+![Release](https://maven.firstdark.dev/api/badge/latest/releases/com/hypherionmc/hyloom/com.hypherionmc.hyloom.gradle.plugin?name=Release) ![snapshot](https://maven.firstdark.dev/api/badge/latest/snapshots/com/hypherionmc/hyloom/com.hypherionmc.hyloom.gradle.plugin?name=Snapshot)
+
 Add the plugin to your `build.gradle`:
 
 ```groovy

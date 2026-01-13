@@ -39,7 +39,7 @@ gradlePlugin {
 publishing {
     repositories {
         maven {
-            url = uri(System.getenv("MAVEN_URL"))
+            url = uri("https://maven.firstdark.dev/${if (orion.getProperty("releaseType") == "snapshot") { "snapshots"} else { "releases" } }")
             credentials {
                 username = System.getenv("MAVEN_USER")
                 password = System.getenv("MAVEN_PASS")
